@@ -1,56 +1,124 @@
 <!DOCTYPE html>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet"> 
-<style type="text/css">
-  @import url("eportfolio.css");
-</style>
-<script src="resize.js"></script>
-<html>
-    <body>
-        <div class = "mycontainer" style = "color : white;">
-            <nav class="nav">
-                <ul>
-                    <li>
-                        <a href="./index.html" class="navigationlis" id="aHome">WELCOME</a>
-                    </li>
-                    <li>
-                        <a href="./Engeneering.html" class="navigationlis" id="aEng">ENGINEERING COURSE</a>
-                    </li>
-                    <li>
-                        <a href="./PROJECTS.html" class="navigationlis" id="aProjects">INTERNATIONAL MOBILITY</a>
-                    </li>
-                    <li>
-                        <a href="./civic.html" class="navigationlis" id="aExperience">SUSTAINABILITY & CIVIC ENGAGEMENT</a>
-                    </li>
-                    <li>
-                        <a href="./sports.html" class="navigationlis" id="aContact">SPORT & OTHER ACTIVITIES</a>
-                    </li>
-                    <li>
-                        <a href="./career.html" class="navigationlis" id="aCareer">CAREER DEVELOPMENT</a>
-                    </li>
-                    <li>
-                        <a href="./Resume.html" class="navigationlis" id="aResume">CV</a>
-                    </li>
-                </ul>
-                </nav>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sport and other activities | Mohamed Wassim Ezzaim</title>
+    <meta name="description" content="What Mohamed Wassim Ezzaim does outside class: weightlifting, coding and martial arts." />
+    <meta name="author" content="Mohamed Wassim Ezzaim" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href="https://ezzaim-pro.github.io/ezzaim.eportfolio/sports.html" />
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sport and other activities | Mohamed Wassim Ezzaim" />
+    <meta property="og:description" content="What Mohamed Wassim Ezzaim does outside class: weightlifting, coding and martial arts." />
+    <meta property="og:url" content="https://ezzaim-pro.github.io/ezzaim.eportfolio/sports.html" />
+    <meta property="og:image" content="https://ezzaim-pro.github.io/ezzaim.eportfolio/assets/img/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="eportfolio.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="sky" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="./index.html">M.W. EZZAIM</a>
+      <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+          Menu
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="./index.html">Welcome</a></li>
+          <li><a href="./Engeneering.html">Engineering</a></li>
+          <li><a href="./PROJECTS.html">Projects</a></li>
+          <li><a href="./mobility.html">Mobility</a></li>
+          <li><a href="./civic.html">Civic engagement</a></li>
+          <li><a href="./sports.html" aria-current="page">Activities</a></li>
+          <li><a href="./career.html">Career</a></li>
+          <li><a href="./Resume.html">CV</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1 class="page-title">Sport &amp; other activities</h1>
+      <p class="page-intro">The activities I enjoy outside class.</p>
+
+      <div class="tiles">
+        <article class="card tile">
+          <img
+            src="assets/img/weight-640.webp"
+            srcset="assets/img/weight-640.webp 640w, assets/img/weight.webp 1200w"
+            sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"
+            width="640"
+            height="427"
+            alt="Barbell on a gym floor during a deadlift"
+            loading="lazy"
+          />
+          <h2>Weightlifting</h2>
+        </article>
+        <article class="card tile">
+          <img
+            src="assets/img/coding-640.webp"
+            srcset="assets/img/coding-640.webp 640w, assets/img/coding.webp 1200w"
+            sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"
+            width="640"
+            height="427"
+            alt="Laptop showing code in a dark room"
+            loading="lazy"
+          />
+          <h2>Coding</h2>
+        </article>
+        <article class="card tile">
+          <img
+            src="assets/img/arts-640.webp"
+            srcset="assets/img/arts-640.webp 640w, assets/img/arts.webp 1200w"
+            sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"
+            width="640"
+            height="427"
+            alt="Two fighters in a ring, one landing a kick"
+            loading="lazy"
+          />
+          <h2>Martial arts</h2>
+        </article>
+      </div>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-id">
+          <span class="footer-name">Mohamed Wassim Ezzaim</span>
+          <span class="footer-tag">Digital Sciences engineering student &middot; ENSEEIHT, Toulouse INP</span>
         </div>
-        <div class="sky"></div>
-        <script src="stars.js"></script>
-        <div class="divsports">
-            <div class="weight">
-                <img src="weight.jpg" class="weight"></img>
-                <p >WEIGHTLIFTING</p>
-            </div>
-            <div class="CODING">
-                <img src="coding.jpg" class="weight"></img>
-                <p >CODING</p>
-            </div>
-            <div class="ARTS">
-                <img src="arts.jpg" class="weight"></img>
-                <p >MARTIAL ARTS</p>
-            </div>
-        </div>
-        <div style="font-size: 200%;text-align: center; color:#225c7e; margin-top: 5vh;">
-                <p>THESE ARE THE OTHER ACTIVITIES I ENJOY</p>
-        </div>
-    </body>
+        <span class="footer-copy">&copy; 2026 Mohamed Wassim Ezzaim</span>
+        <ul class="footer-links">
+          <li>
+            <a href="mailto:ezzaim.mw@hotmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              Email
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/mohamed-wassim-ezzaim-a99b65386" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="./Resume.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              CV
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
 </html>

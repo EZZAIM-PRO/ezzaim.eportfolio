@@ -1,123 +1,181 @@
 <!DOCTYPE html>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet"> 
-<style type="text/css">
-  @import url("eportfolio.css");
-</style>
-<script src="resize.js"></script>
-<html>
-    <body style="overflow-y:scroll ;">
-        <div class = "mycontainer" style = "color : white;">
-            <nav class="nav">
-                <ul>
-                    <li>
-                        <a href="./index.html" class="navigationlis" id="aHome">WELCOME</a>
-                    </li>
-                    <li>
-                        <a href="./Engeneering.html" class="navigationlis" id="aEng">ENGINEERING COURSE</a>
-                    </li>
-                    <li>
-                        <a href="./PROJECTS.html" class="navigationlis" id="aProjects">INTERNATIONAL MOBILITY</a>
-                    </li>
-                    <li>
-                        <a href="./civic.html" class="navigationlis" id="aExperience">SUSTAINABILITY & CIVIC ENGAGEMENT</a>
-                    </li>
-                    <li>
-                        <a href="./sports.html" class="navigationlis" id="aContact">SPORT & OTHER ACTIVITIES</a>
-                    </li>
-                    <li>
-                        <a href="./career.html" class="navigationlis" id="aCareer">CAREER DEVELOPMENT</a>
-                    </li>
-                    <li>
-                        <a href="./Resume.html" class="navigationlis" id="aResume">CV</a>
-                    </li>
-                </ul>
-                </nav>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV | Mohamed Wassim Ezzaim</title>
+    <meta name="description" content="CV of Mohamed Wassim Ezzaim, Digital Sciences engineering student at ENSEEIHT looking for a summer 2027 internship." />
+    <meta name="author" content="Mohamed Wassim Ezzaim" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href="https://ezzaim-pro.github.io/ezzaim.eportfolio/Resume.html" />
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CV | Mohamed Wassim Ezzaim" />
+    <meta property="og:description" content="CV of Mohamed Wassim Ezzaim, Digital Sciences engineering student at ENSEEIHT looking for a summer 2027 internship." />
+    <meta property="og:url" content="https://ezzaim-pro.github.io/ezzaim.eportfolio/Resume.html" />
+    <meta property="og:image" content="https://ezzaim-pro.github.io/ezzaim.eportfolio/assets/img/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="eportfolio.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="sky" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="./index.html">M.W. EZZAIM</a>
+      <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+          Menu
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="./index.html">Welcome</a></li>
+          <li><a href="./Engeneering.html">Engineering</a></li>
+          <li><a href="./PROJECTS.html">Projects</a></li>
+          <li><a href="./mobility.html">Mobility</a></li>
+          <li><a href="./civic.html">Civic engagement</a></li>
+          <li><a href="./sports.html">Activities</a></li>
+          <li><a href="./career.html">Career</a></li>
+          <li><a href="./Resume.html" aria-current="page">CV</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1 class="page-title">CV</h1>
+
+      <section aria-label="Contact">
+        <div class="contact-grid">
+          <div class="card">
+            <div class="card-body">
+              <span class="contact-label">Email</span>
+              <a href="mailto:ezzaim.mw@hotmail.com">ezzaim.mw@hotmail.com</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/mohamed-wassim-ezzaim-a99b65386" rel="noopener">Mohamed Wassim Ezzaim</a>
+            </div>
+          </div>
         </div>
-        <div class="sky"></div>
-        <script src="stars.js"></script>
-        <div style="align-items: center;padding-left:0.5%;">
-            <div class="res1">
-                <div class="resres1">
-                    <p style="color:white;font-size:130%;padding-left:2.5%">Email: mohamedwassim.ezzaim@etu.toulouse-inp.fr</p>
-                </div>
-                <div class="resres2">
-                    <p style="color:white;font-size:130%;padding-left:14%">Phone: +33 7 43 66 99 24</p> 
-                </div>
-                <div class="resres3">
-                    <a class="navigationlis" style="color:white;font-size:130%;padding-left:7%;" href="https://www.linkedin.com/in/mohamed-wassim-ezzaim-a99b65386">LinkedIn: MOHAMED WASSIM EZZAIM</a> 
-                </div>
-            </div>
-            <div style="padding-left:12vw;padding-top :13vh">
-                <p  class="coname3"style="font-size:150%;color:white">RESUME</p>
-            </div>
-            <div class="res2">
-                <p>I am a motivated and meticulous student at ENSEEIHT, currently preparing for a degree in digital engineering.
-                    I possess strong problem-solving and communication skills acquired through university and personal projects.
-                    I am looking for a summer internship to apply these technical skills and gain experience working within a team.
-                </p>
-            </div>
-            <div style="padding-top: 5vh;padding-left:12vw">
-                <p  class="coname3"style="font-size:150%;color:white">EDUCATION</p>
-            </div>
-            <div class="res4">
-                <p>Engineering student at ENSEEIHT(2025)
-                </p>
-            </div>
-            <div class="res4">
-                <p>Preparatory Classes(2023-2025)</p>
-            </div>
-            <div class="res4">
-                <p>Equivalent to the French Baccalauréat degree in SM BIOF(2023)
-                </p>
-            </div>
-            <div class="res4">
-                <p>Cambridge B2 level(2021)
-                </p>
-            </div>
-            <div style="padding-top: 5vh;padding-left:12vw">
-                <p  class="coname3"style="font-size:150%;color:white">SKILLS</p>
-            </div>
-            <div class="res5">
-                <ul style="color:white">
-                    <li>Good time management and organizational skills</li>
-                    <li>Logical reasoning and modeling</li>
-                    <li>Advanced mathematics and scientific concepts</li>
-                    <li>Proficiency in Microsoft Office</li>
-                    <li>Good verbal and written communication skills</li>
-                    <li>Data analysis and interpretation</li>
-                    <li>Proficiency in programming languages: Python, HTML, MATLAB, CSS, JavaScript, Java, Ada.</li>
-                </ul>
-            </div>
-            <div style="padding-top: 5vh;padding-left:12vw">
-                <p class="coname3"style="font-size:150%;color:white">LANGUAGES</p>
-            </div>
-            <div class="res6">
-                <ul style="color:white">
-                    <li>Arabic</li>
-                    <li>French</li>
-                    <li>English</li>
-                    <li>Currently learning Japanese</li>
-                </ul>
-            </div>
-            <div style="padding-top: 5vh;padding-left:12vw">
-                <p  class="coname3"style="font-size:150%;color:white">PERSONAL PROJECTS</p>
-            </div>
-            <div class="res7">
-                <ul style="color:white">
-                    <li>A fishing game</li>
-                    <li>An app that scans the nearest stores and displays their best products and offers</li>
-                    <li>AI that scans images of breast cancer and classifies them</li>
-                    <li>An app that makes it easier to perform repetitive tasks using voice commands.</li>
-                </ul>
-            </div>
-            <div style="padding-top : 5%; display: flex; justify-content:space-evenly;">
-                 <a href="./RESUME.pdf" class="buttondown" download>Download CV in French</a>
-                 <a href="./RESUME EN.pdf" class="buttondown" download>Download CV in English</a>
-            </div>
-           
+      </section>
+
+      <h2 class="section-title">Profile</h2>
+      <div class="card">
+        <div class="card-body">
+          <p>
+            Engineering student in Digital Sciences at ENSEEIHT, Toulouse INP, interested in artificial intelligence,
+            software development and IT infrastructure. I have academic experience in machine learning with Python and
+            TensorFlow and in mobile app development, hands-on practice with Linux, Docker, Git and computer networks,
+            and a first experience in cybersecurity. I am looking for a summer 2027 internship in DevOps, Cloud,
+            software development or AI.
+          </p>
         </div>
-        
+      </div>
 
+      <h2 class="section-title">Experience</h2>
+      <div class="card">
+        <div class="card-body">
+          <h3>Trésorerie Générale du Royaume (TGR), Rabat, Morocco</h3>
+          <p>Cybersecurity intern &middot; July to August 2026</p>
+          <ul class="bullets">
+            <li>Set up a web security test lab with Kali Linux, Docker, VirtualBox, DVWA and OWASP Juice Shop.</li>
+            <li>Analysed HTTP/HTTPS traffic and tested web vulnerabilities with Burp Suite and SQLMap.</li>
+            <li>Studied remediations: input validation, parameterised queries, session hardening and privilege management.</li>
+            <li>Documented the tests, the vulnerabilities found and the security recommendations.</li>
+          </ul>
+        </div>
+      </div>
 
+      <h2 class="section-title">Education</h2>
+      <div class="card">
+        <div class="card-body">
+          <ul class="timeline">
+            <li><time>2025&ndash;now</time>Engineering degree in Digital Sciences, ENSEEIHT, Toulouse INP</li>
+            <li><time>2023&ndash;2025</time>Preparatory classes, Moulay Youssef and Abulcassis, Rabat</li>
+            <li><time>2023</time>Baccalaureate in Mathematical Sciences B, Annexe Maria, Temara</li>
+          </ul>
+        </div>
+      </div>
 
-        
+      <h2 class="section-title">Projects</h2>
+      <div class="card">
+        <div class="card-body">
+          <ul class="bullets">
+            <li><strong>Medical image classification</strong> (Python, TensorFlow): a model that detects breast cancer in medical images, 70% accuracy.</li>
+            <li><strong>Store finder mobile app</strong> (React Native, JavaScript): find nearby stores and browse their products and offers, with the Google Maps API.</li>
+            <li><strong>Computer network design</strong>: built a network with DNS and Web services and configured NAT.</li>
+            <li><strong>Foundations of AI and neural networks</strong>: neuron and layer architectures, matrix operations and the maths behind machine learning.</li>
+          </ul>
+          <p><a href="./PROJECTS.html">More about my projects</a></p>
+        </div>
+      </div>
+
+      <h2 class="section-title">Technical skills</h2>
+      <div class="card">
+        <div class="card-body">
+          <ul class="bullets">
+            <li><strong>Programming:</strong> Python, C, C++, Java, JavaScript, HTML, CSS, Ada</li>
+            <li><strong>AI and development:</strong> TensorFlow, machine learning, image classification, React Native, APIs</li>
+            <li><strong>Systems and DevOps:</strong> Linux, Docker, Git, command line, virtualisation</li>
+            <li><strong>Networks and security:</strong> TCP/IP, DNS, NAT, HTTP/HTTPS, Burp Suite, SQLMap</li>
+            <li><strong>Other:</strong> VHDL, SHDL, MATLAB, signal processing</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="section-title">Certifications and languages</h2>
+      <div class="card">
+        <div class="card-body">
+          <ul class="bullets">
+            <li><strong>Certifications:</strong> Cisco Networking Academy, Introduction to Cybersecurity; Cambridge English B2</li>
+            <li><strong>Languages:</strong> Arabic (native), French (C2), English (B2), Japanese (beginner)</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="section-title">Download</h2>
+      <div class="actions">
+        <a class="button button-primary" href="./RESUME%20EN.pdf" download>CV in English (PDF)</a>
+        <a class="button" href="./RESUME.pdf" download hreflang="fr">CV in French (PDF)</a>
+      </div>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-id">
+          <span class="footer-name">Mohamed Wassim Ezzaim</span>
+          <span class="footer-tag">Digital Sciences engineering student &middot; ENSEEIHT, Toulouse INP</span>
+        </div>
+        <span class="footer-copy">&copy; 2026 Mohamed Wassim Ezzaim</span>
+        <ul class="footer-links">
+          <li>
+            <a href="mailto:ezzaim.mw@hotmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              Email
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/mohamed-wassim-ezzaim-a99b65386" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="./Resume.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              CV
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
