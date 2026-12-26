@@ -390,6 +390,11 @@ body:has(.hero) .site-footer::before {
   color: var(--accent);
 }
 
+/* ---------- PPP ---------- */
+.slides-next {
+  margin-top: 1.5rem;
+}
+
 /* ---------- Home ---------- */
 .hero {
   display: grid;

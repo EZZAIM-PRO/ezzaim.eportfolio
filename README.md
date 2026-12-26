@@ -10,6 +10,8 @@ Live site: https://ezzaim-pro.github.io/ezzaim.eportfolio/
 - `*.html`: one file per page, plain HTML, no build step.
 - `eportfolio.css`: the single stylesheet for every page (mobile first).
 - `site.js`: starfield background and the mobile menu.
+- `ppp.html`: PPP career project, with the PowerPoint to download.
+- `cv-source/`: editable CVs; print each page to PDF from a browser to update `RESUME.pdf` (French) and `RESUME EN.pdf` (English).
 - `assets/img/`: images, compressed to WebP (photos have a 640 px and a 1200 px version).
 
 ## Adding an image
